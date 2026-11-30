@@ -59,6 +59,7 @@ This creates parallelism at two levels: two groups process different output rows
 
 ### Why INT8 inputs and INT32 output
 
+[View Claude Conversation added by Abkhan]([https://claude.ai](https://claude.ai/share/0528a71a-b3a0-4251-9885-b42e7354f932))
 INT8 represents −128…127. Each product fits exactly in INT16; for example, (−128)×(−128)=16,384. Each C element sums at most K=32 products, so:
 
 **|C[i,j]| ≤ 32 × 128² = 524,288.**
